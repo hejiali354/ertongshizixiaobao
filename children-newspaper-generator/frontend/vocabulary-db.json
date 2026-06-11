@@ -1,0 +1,288 @@
+{
+  "themes": [
+    {
+      "id": "supermarket",
+      "name": "超市",
+      "title_suggestion": "走进超市",
+      "description": "超市购物场景，包含各种商品和设施",
+      "character": "收银员",
+      "vocabulary": {
+        "core": [
+          "shōu yín yuán 收银员",
+          "huò jià 货架",
+          "tuī chē 推车",
+          "shāng diàn 商店",
+          "gòu wù 购物"
+        ],
+        "items": [
+          "píng guǒ 苹果",
+          "xiāng jiāo 香蕉",
+          "niú nǎi 牛奶",
+          "miàn bāo 面包",
+          "shū cài 蔬菜",
+          "jī dàn 鸡蛋",
+          "qiāo kè li 巧克力",
+          "guǒ zhī 果汁"
+        ],
+        "environment": [
+          "chū kǒu 出口",
+          "rù kǒu 入口",
+          "jià tái 架台",
+          "dēng 灯",
+          "qiáng 墙",
+          "bǎo xiān 柜 保险柜",
+          "jià mǎ shān 架码山"
+        ]
+      }
+    },
+    {
+      "id": "hospital",
+      "name": "医院",
+      "title_suggestion": "小小医院",
+      "description": "医院看病场景，包含医生、护士和医疗设施",
+      "character": "医生",
+      "vocabulary": {
+        "core": [
+          "yī shēng 医生",
+          "hù shi 护士",
+          "bìng rén 病人",
+          "zhěn suǒ 诊所",
+          "yī yuàn 医院"
+        ],
+        "items": [
+          "tǐ wēn ji 体温计",
+          "yào 药",
+          "yī yī 医衣",
+          "chuáng 床",
+          "zhēn 针",
+          "tīng zhěn qì 听诊器",
+          "miàn zhēn 面针",
+          "kǒu zhào 口罩"
+        ],
+        "environment": [
+          "bǎo jiàn tái 保健台",
+          "dēng 灯",
+          "qiáng 墙",
+          "mén 门",
+          "chuāng 窗",
+          "dì 地",
+          "zhǐ shì pái 指示牌"
+        ]
+      }
+    },
+    {
+      "id": "park",
+      "name": "公园",
+      "title_suggestion": "快乐公园",
+      "description": "公园游玩场景，包含树木、花草和游乐设施",
+      "character": "园丁",
+      "vocabulary": {
+        "core": [
+          "gōng yuán 公园",
+          "huā huā 花花",
+          "shù 树",
+          "cǎo 草",
+          "xiǎo péng yǒu 小朋友"
+        ],
+        "items": [
+          "huā 花朵",
+          "niǎo 鸟",
+          "hú dié 蝴蝶",
+          "qiū qiān 秋千",
+          "huá tǐ 滑梯",
+          "qián qián 钱 钱",
+          "sǎi shuǐ zhǎn 赛水战",
+          "lóng yǒu 龙游"
+        ],
+        "environment": [
+          "lù 路",
+          "qiáo 桥",
+          "hé 河",
+          "shān 山",
+          "shí 石",
+          "dēng 灯",
+          "cháng yǐ 长椅"
+        ]
+      }
+    },
+    {
+      "id": "school",
+      "name": "学校",
+      "title_suggestion": "我的学校",
+      "description": "学校学习场景，包含教室、老师和各种学习用品",
+      "character": "老师",
+      "vocabulary": {
+        "core": [
+          "lǎo shī 老师",
+          "xué shēng 学生",
+          "jiào shì 教室",
+          "xué xiào 学校",
+          "hēi bǎn 黑板"
+        ],
+        "items": [
+          "shū 书",
+          "bǐ 笔",
+          "běn zì 本子",
+          "zhuō zi 桌子",
+          "yǐ zi 椅子",
+          "wén jù hé 文具盒",
+          "chǐ 尺",
+          "xiàng pí 橡皮"
+        ],
+        "environment": [
+          "mén 门",
+          "chuāng 窗",
+          "qiáng 墙",
+          "dēng 灯",
+          "dì 地",
+          "hǎi bǎo 海报",
+          "guà zhōng 挂钟"
+        ]
+      }
+    },
+    {
+      "id": "home",
+      "name": "家庭",
+      "title_suggestion": "温暖的家",
+      "description": "家庭生活场景，包含房间、家具和家庭成员",
+      "character": "妈妈",
+      "vocabulary": {
+        "core": [
+          "jiā 家",
+          "mā ma 妈妈",
+          "bà ba 爸爸",
+          "yé ye 爷爷",
+          "nǎi nai 奶奶"
+        ],
+        "items": [
+          "zhuō zi 桌子",
+          "yǐ zi 椅子",
+          "chuáng 床",
+          "shā fā 沙发",
+          "diàn shì 电视",
+          "bīng xiāng 冰箱",
+          "xǐ yī jī 洗衣机",
+          "diàn huà 电话"
+        ],
+        "environment": [
+          "kè tīng 客厅",
+          "wò shì 卧室",
+          "chú fáng 厨房",
+          "wèi shēng jiān 卫生间",
+          "mén 门",
+          "chuāng 窗",
+          "dēng 灯",
+          "bì bì 壁壁"
+        ]
+      }
+    },
+    {
+      "id": "zoo",
+      "name": "动物园",
+      "title_suggestion": "动物朋友",
+      "description": "动物园场景，包含各种可爱的动物",
+      "character": "饲养员",
+      "vocabulary": {
+        "core": [
+          "sī yǎng yuán 饲养员",
+          "dòng wù 动物",
+          "lóng 笼",
+          "dòng wù yuàn 动物园",
+          "xíng rén 行人"
+        ],
+        "items": [
+          "xìng xìng 猩猩",
+          "hóu zi 猴子",
+          "dà xiàng 大象",
+          "cháng jǐng lù 长颈鹿",
+          "shī zi 狮子",
+          "lǎo hǔ 老虎",
+          "xiǎo xióng 小熊",
+          "tù zi 兔子"
+        ],
+        "environment": [
+          "cǎo 草",
+          "shù 树",
+          "shān 山",
+          "hé 河",
+          "shí 石",
+          "lù 路",
+          "qiáo 桥",
+          "zhǐ shì pái 指示牌"
+        ]
+      }
+    },
+    {
+      "id": "library",
+      "name": "图书馆",
+      "title_suggestion": "书香世界",
+      "description": "图书馆阅读场景，包含书籍和阅读设施",
+      "character": "图书管理员",
+      "vocabulary": {
+        "core": [
+          "tú shū guǎn 图书馆",
+          "shū 书",
+          "tú shū guǎn lǐ yuán 图书馆管理员",
+          "dú zhě 读者",
+          "shū jià 书架"
+        ],
+        "items": [
+          "gù shi 故事",
+          "tú huà shū 图画书",
+          "kè wài shū 课外书",
+          "bǐ 笔",
+          "běn zì 本子",
+          "shū qiān 书签",
+          "dēng 灯",
+          "zhuō zi 桌子"
+        ],
+        "environment": [
+          "mén 门",
+          "chuāng 窗",
+          "qiáng 墙",
+          "dì 地",
+          "zhǐ shì pái 指示牌",
+          "hǎi bǎo 海报",
+          "yǐ zi 椅子",
+          "dú shì dú 视读"
+        ]
+      }
+    },
+    {
+      "id": "kitchen",
+      "name": "厨房",
+      "title_suggestion": "小小厨房",
+      "description": "厨房烹饪场景，包含厨具和食材",
+      "character": "厨师",
+      "vocabulary": {
+        "core": [
+          "chú shī 厨师",
+          "chú fáng 厨房",
+          "zào 台",
+          "guō 锅",
+          "shāo chéi 烧柴"
+        ],
+        "items": [
+          "dāo 刀",
+          "chā 叉",
+          "wǎn 碗",
+          "pán zi 盘子",
+          "shāo zi 勺子",
+          "kuài zi 筷子",
+          "huǒ guō 火锅",
+          "zhēng lóng 蒸笼"
+        ],
+        "environment": [
+          "shuǐ lóng tóu 水龙头",
+          "xǐ shǒu chí 洗手池",
+          "bīng xiāng 冰箱",
+          "mén 门",
+          "chuāng 窗",
+          "dēng 灯",
+          "qiáng 墙",
+          "dì 地"
+        ]
+      }
+    }
+  ]
+}

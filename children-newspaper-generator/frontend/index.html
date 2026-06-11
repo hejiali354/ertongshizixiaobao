@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>儿童识字小报生成器</title>
+  <meta name="description" content="为5-9岁儿童生成识字学习小报">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- 页面头部 -->
+    <header class="header">
+      <h1 class="title">
+        <span class="icon">📚</span>
+        儿童识字小报生成器
+      </h1>
+      <p class="subtitle">选择主题，一键生成专属识字学习小报</p>
+    </header>
+
+    <!-- 主要内容区 -->
+    <main class="main-content">
+      <!-- 配置区域 -->
+      <section class="config-section">
+        <!-- API 配置 -->
+        <div class="form-group">
+          <label class="form-label" for="apiKeyInput">
+            <span class="label-icon">🔑</span>
+            API Key
+          </label>
+          <input
+            type="password"
+            id="apiKeyInput"
+            class="form-input"
+            placeholder="请输入你的 Nano Banana Pro API Key"
+          >
+          <span class="form-hint">
+            获取 API Key: <a href="https://kie.ai/api-key" target="_blank">kie.ai/api-key</a>
+            (保存在本地浏览器中)
+          </span>
+        </div>
+
+        <!-- 主题选择 -->
+        <div class="form-group">
+          <label class="form-label">
+            <span class="label-icon">🎨</span>
+            选择主题
+          </label>
+          <div id="themeGrid" class="theme-grid">
+            <!-- 主题卡片将通过JS动态生成 -->
+            <div class="loading">加载中...</div>
+          </div>
+        </div>
+
+        <!-- 标题输入 -->
+        <div class="form-group">
+          <label class="form-label" for="titleInput">
+            <span class="label-icon">✏️</span>
+            小报标题
+          </label>
+          <input
+            type="text"
+            id="titleInput"
+            class="form-input"
+            placeholder="使用默认标题或输入自定义标题"
+            maxlength="20"
+          >
+          <span class="form-hint">留空则使用主题默认标题</span>
+        </div>
+
+        <!-- 词汇预览 -->
+        <div class="form-group">
+          <label class="form-label">
+            <span class="label-icon">📝</span>
+            识字词汇
+          </label>
+          <div id="vocabularyPreview" class="vocabulary-preview">
+            <!-- 词汇列表将通过JS动态生成 -->
+          </div>
+        </div>
+
+        <!-- 输出设置 -->
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="aspectRatio">
+              <span class="label-icon">📐</span>
+              宽高比
+            </label>
+            <select id="aspectRatio" class="form-select">
+              <option value="3:4" selected>3:4 (竖版A4)</option>
+              <option value="1:1">1:1 (正方形)</option>
+              <option value="2:3">2:3 (竖版)</option>
+              <option value="9:16">9:16 (手机竖版)</option>
+              <option value="16:9">16:9 (横版)</option>
+              <option value="4:3">4:3 (横版)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="resolution">
+              <span class="label-icon">🔍</span>
+              分辨率
+            </label>
+            <select id="resolution" class="form-select">
+              <option value="2K" selected>2K (推荐)</option>
+              <option value="1K">1K (快速)</option>
+              <option value="4K">4K (高清)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- 生成按钮 -->
+        <button id="generateBtn" class="btn-primary" disabled>
+          <span class="btn-icon">✨</span>
+          生成小报
+        </button>
+      </section>
+
+      <!-- 结果区域 -->
+      <section id="resultSection" class="result-section hidden">
+        <div class="result-header">
+          <h2 class="result-title">生成结果</h2>
+          <button id="closeResult" class="btn-close" aria-label="关闭结果">
+            <span>✕</span>
+          </button>
+        </div>
+
+        <!-- 进度显示 -->
+        <div id="progressContainer" class="progress-container">
+          <div class="progress-info">
+            <span class="progress-icon">⏳</span>
+            <span id="progressText">正在生成中，请稍候...</span>
+          </div>
+          <div class="progress-bar">
+            <div id="progressFill" class="progress-fill"></div>
+          </div>
+          <div class="progress-details">
+            <span id="progressAttempts">已尝试: 0次</span>
+            <span id="progressState">状态: 等待中</span>
+          </div>
+        </div>
+
+        <!-- 图片展示 -->
+        <div id="imageContainer" class="image-container hidden">
+          <img id="resultImage" class="result-image" alt="生成的识字小报">
+          <div class="image-actions">
+            <button id="downloadBtn" class="btn-secondary">
+              <span>💾</span>
+              下载图片
+            </button>
+            <button id="regenerateBtn" class="btn-secondary">
+              <span>🔄</span>
+              重新生成
+            </button>
+          </div>
+        </div>
+
+        <!-- 错误显示 -->
+        <div id="errorContainer" class="error-container hidden">
+          <div class="error-icon">❌</div>
+          <div id="errorText" class="error-text">生成失败，请重试</div>
+          <button id="retryBtn" class="btn-secondary">
+            <span>🔄</span>
+            重试
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <!-- 页面底部 -->
+    <footer class="footer">
+      <p>使用 Nano Banana Pro AI 模型生成</p>
+      <p class="footer-note">适合5-9岁儿童识字学习使用</p>
+    </footer>
+  </div>
+
+  <!-- 脚本 -->
+  <script src="js/prompt-generator.js"></script>
+  <script src="js/api-client.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
